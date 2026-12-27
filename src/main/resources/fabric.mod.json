@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "autoboat",
+  "version": "${version}",
+  "name": "AutoBoat",
+  "description": "Prosty mod do automatycznego sterowania lodka po nagranej trasie (singleplayer / wlasne serwery).",
+  "authors": [
+    "Gracz"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.autoboat.AutoBoatClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
